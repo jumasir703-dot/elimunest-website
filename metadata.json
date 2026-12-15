@@ -1,0 +1,6 @@
+{
+  "name": "ElimuNest",
+  "description": "Customized school management platform for African schools featuring annual plans for admissions, timetables, attendance, exams & grades, finance & accounting, plus a separate communication add-on.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
