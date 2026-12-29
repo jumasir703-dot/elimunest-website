@@ -6,9 +6,9 @@ interface DemoRequestSectionProps {
 }
 
 const WHATSAPP_CONTACTS = [
+  { label: '+254 704 267 824 (Main Helpline)', waNumber: '254704267824' },
   { label: '+254 723 050 006', waNumber: '254723050006' },
   { label: '+254 732 050 006', waNumber: '254732050006' },
-  { label: '+254 704 267 824', waNumber: '254704267824' },
 ];
 
 export function DemoRequestSection({ focusTrigger }: DemoRequestSectionProps) {
@@ -138,14 +138,20 @@ export function DemoRequestSection({ focusTrigger }: DemoRequestSectionProps) {
                     Direct Phone &amp; WhatsApp Lines
                   </p>
                   <div className="mt-1 flex flex-col gap-1 font-mono text-sm font-medium text-[#06234B] tabular-nums">
+                    <a
+                      href="tel:+254704267824"
+                      className="font-semibold text-[#00874B] hover:text-[#006F3D]"
+                    >
+                      +254 704 267 824{' '}
+                      <span className="font-sans text-xs font-medium text-slate-500">
+                        · Main Helpline
+                      </span>
+                    </a>
                     <a href="tel:+254723050006" className="hover:text-[#00874B]">
                       +254 723 050 006
                     </a>
                     <a href="tel:+254732050006" className="hover:text-[#00874B]">
                       +254 732 050 006
-                    </a>
-                    <a href="tel:+254704267824" className="hover:text-[#00874B]">
-                      +254 704 267 824
                     </a>
                   </div>
                 </div>

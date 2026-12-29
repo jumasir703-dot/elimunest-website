@@ -50,9 +50,9 @@ const SOCIAL_CHANNELS = [
 ];
 
 const PHONE_NUMBERS = [
-  { label: '+254 723 050 006', href: 'tel:+254723050006' },
-  { label: '+254 732 050 006', href: 'tel:+254732050006' },
-  { label: '+254 704 267 824', href: 'tel:+254704267824' },
+  { label: '+254 704 267 824', href: 'tel:+254704267824', isMain: true },
+  { label: '+254 723 050 006', href: 'tel:+254723050006', isMain: false },
+  { label: '+254 732 050 006', href: 'tel:+254732050006', isMain: false },
 ];
 
 export function Footer({ onRequestDemo }: FooterProps) {
@@ -151,9 +151,17 @@ export function Footer({ onRequestDemo }: FooterProps) {
                     <a
                       key={phone.href}
                       href={phone.href}
-                      className="w-fit transition-colors hover:text-[#86EFAC]"
+                      className={`w-fit transition-colors hover:text-[#86EFAC] ${
+                        phone.isMain ? 'font-semibold text-white' : 'text-slate-200'
+                      }`}
                     >
                       {phone.label}
+                      {phone.isMain && (
+                        <span className="font-sans text-xs font-normal text-[#86EFAC]">
+                          {' '}
+                          · Main Helpline
+                        </span>
+                      )}
                     </a>
                   ))}
                 </div>
