@@ -6,9 +6,7 @@ interface DemoRequestSectionProps {
 }
 
 const WHATSAPP_CONTACTS = [
-  { label: '+254 704 267 824 (Main Helpline)', waNumber: '254704267824' },
-  { label: '+254 723 050 006', waNumber: '254723050006' },
-  { label: '+254 732 050 006', waNumber: '254732050006' },
+  { label: '+254 704 267 824', waNumber: '254704267824' },
 ];
 
 export function DemoRequestSection({ focusTrigger }: DemoRequestSectionProps) {
@@ -127,7 +125,7 @@ export function DemoRequestSection({ focusTrigger }: DemoRequestSectionProps) {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-600">
               Fill in your school details, email, and phone number to prepare an instant demo
-              notification directly to our WhatsApp lines and email team.
+              notification directly to our WhatsApp helpline and email team.
             </p>
 
             <div className="mt-8 space-y-4 border-t border-[#CFE2EC] pt-6 text-sm">
@@ -135,23 +133,14 @@ export function DemoRequestSection({ focusTrigger }: DemoRequestSectionProps) {
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#00874B]" />
                 <div>
                   <p className="text-xs font-semibold text-slate-500">
-                    Direct Phone &amp; WhatsApp Lines
+                    Helpline &amp; WhatsApp
                   </p>
                   <div className="mt-1 flex flex-col gap-1 font-mono text-sm font-medium text-[#06234B] tabular-nums">
                     <a
                       href="tel:+254704267824"
                       className="font-semibold text-[#00874B] hover:text-[#006F3D]"
                     >
-                      +254 704 267 824{' '}
-                      <span className="font-sans text-xs font-medium text-slate-500">
-                        · Main Helpline
-                      </span>
-                    </a>
-                    <a href="tel:+254723050006" className="hover:text-[#00874B]">
-                      +254 723 050 006
-                    </a>
-                    <a href="tel:+254732050006" className="hover:text-[#00874B]">
-                      +254 732 050 006
+                      +254 704 267 824
                     </a>
                   </div>
                 </div>
@@ -201,13 +190,13 @@ export function DemoRequestSection({ focusTrigger }: DemoRequestSectionProps) {
                         {submittedRequest.phone}
                       </span>
                       ) is formatted below. Click to send the notification directly to our
-                      WhatsApp numbers and email addresses:
+                      WhatsApp helpline and email addresses:
                     </p>
 
                     <div className="mt-5 space-y-4 rounded-xl border border-[#DCE6F0] bg-[#F4F8FA] p-4">
                       <div>
                         <p className="text-xs font-semibold text-[#06234B]">
-                          Send WhatsApp Notification to Contact Numbers:
+                          Send WhatsApp Notification:
                         </p>
                         <div className="mt-2 flex flex-wrap gap-2">
                           {WHATSAPP_CONTACTS.map((contact) => (
